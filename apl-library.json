@@ -1,0 +1,20 @@
+{
+  "name": "urllib3_mock",
+  "package": "urllib3-mock",
+  "version": "1.0.0",
+  "title": "مكتبة urllib3_mock — مكتبة urllib3_mock للغة APL للغة APL",
+  "description": "مكتبة urllib3_mock للغة APL. كلمات عربية للغة APL تلف حزمة urllib3_mock.",
+  "entry": "urllib3_mock_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "urllib3-mock"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "urllib3_mock"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-urllib3_mock"
+}
